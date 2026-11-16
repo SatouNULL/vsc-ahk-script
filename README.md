@@ -4,7 +4,7 @@ This script is to make the desktop wallpaper the VS Code's background using [Gla
 
 The wallpapers are from [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/).
 
-![VSCode with the desktop wallpaper](image.png)
+![VSCode with the desktop wallpaper](readme-files/image.png)
 
 ## CallMode
 
@@ -25,7 +25,7 @@ Wallpaper Engine is paused with its `-control stop` command and resumed with `-c
 
 The taskbar also switches to a fixed colour (`CallColour`, black by default) and goes back to whatever it was before when the share ends. If you shut down mid-call, the previous colour is written back first. Set `CallColour := ""` to leave the taskbar alone.
 
-`AccentColour.ahk` holds the code for reading and setting the taskbar colour. CallMode and TaskbarColour both use it, so keep it next to them.
+`dependencies/AccentColour.ahk` holds the code for reading and setting the taskbar colour. CallMode and TaskbarColour both use it, so keep the `dependencies` folder next to them.
 
 ## TaskbarColour
 

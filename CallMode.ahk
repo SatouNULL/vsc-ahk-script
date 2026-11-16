@@ -1,7 +1,7 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 Persistent
-#Include AccentColour.ahk
+#Include %A_LineFile%\..\dependencies\AccentColour.ahk
 
 ; ---------------- config ----------------
 JsonPath  := A_AppData "\Code\User\settings.json"

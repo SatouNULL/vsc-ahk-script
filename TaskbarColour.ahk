@@ -1,7 +1,7 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 Persistent
-#Include AccentColour.ahk
+#Include %A_LineFile%\..\dependencies\AccentColour.ahk
 
 ; ---------------- config ----------------
 TB_PollMs      := 2000
