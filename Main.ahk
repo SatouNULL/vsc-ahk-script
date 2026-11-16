@@ -4,3 +4,4 @@ Persistent
 
 #Include VSC-hide.ahk
 #Include CallMode.ahk
+#Include TaskbarColour.ahk
